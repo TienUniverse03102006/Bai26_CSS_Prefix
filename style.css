@@ -1,0 +1,9 @@
+h3 {
+  color: red;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
+
+/* Không cho phép bôi hay chọn hay tương tác được */
